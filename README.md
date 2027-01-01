@@ -9,7 +9,7 @@ Mobility AI · Physical AI Engineer
 ### 대표 프로젝트
 
 - [edge-npu-autonomous-driving](https://github.com/junkwon0825/edge-npu-autonomous-driving): CARLA 주행 루프에 GPU와 Furiosa RNGD NPU 인지를 연결
-- [robotics-study](https://github.com/junkwon0825/a0912-peg-in-hole-il): 로봇 공부. ROS 2 큐브 집기와 peg-in-hole 모방학습
+- [robotics-study](https://github.com/junkwon0825/robotics-study): 로봇 공부. ROS 2 큐브 집기와 peg-in-hole 모방학습
 - [Autonomous-Driving](https://github.com/junkwon0825/Autonomous-Driving): CAN, 차량 모델, 차선 유지, 차선 분할
 - [council-minutes-ai](https://github.com/junkwon0825/council-minutes-ai): 지방의회 회의록 이슈 탐색 (6인 팀)
 - [port-vessel-matching-ai](https://github.com/junkwon0825/port-vessel-matching-ai): 항만 기록과 선박 매칭 (3인 팀)
